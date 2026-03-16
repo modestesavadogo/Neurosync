@@ -230,29 +230,3 @@ Planned extensions include:
 * Skill graph construction
 * User analytics dashboard
 * Reinforcement learning from feedback
-
----
-
-# 🤝 Contributing
-
-Contributions are welcome.
-
-1. Fork the repository
-2. Create a feature branch
-3. Submit a pull request
-
----
-
-# 📜 License
-
-MIT License
-
----
-
-# 👤 Author
-
-NuroSync Project
-
-AI-powered personalized mentoring and learning systems.
-
-⭐ If you find this project interesting, consider starring the repository.
