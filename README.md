@@ -1,4 +1,4 @@
-# 🧠 NuroSync
+#  NuroSync
 
 ### AI-Powered Personalized Career Mentor (Discord Bot)
 
@@ -10,7 +10,7 @@ The system runs as a **Discord bot**, allowing users to interact naturally withi
 
 ---
 
-# 🚀 Motivation
+#  Motivation
 
 Learning platforms and career tools are often **generic and static**.
 
@@ -22,9 +22,9 @@ By combining **profile analysis, conversational memory, and LLM reasoning**, Nur
 
 ---
 
-# ✨ Key Features
+#  Key Features
 
-## 📄 Profile Analysis
+##  Profile Analysis
 
 Users upload their CV or profile.
 
@@ -47,7 +47,7 @@ Users can view their parsed profile with:
 
 ---
 
-## 💬 Contextual AI Chat
+##  Contextual AI Chat
 
 ```
 /chat
@@ -64,7 +64,7 @@ The system:
 
 ---
 
-## 🎭 Interactive Career Scenarios
+##  Interactive Career Scenarios
 
 Users can practice real-world situations:
 
@@ -89,7 +89,7 @@ The AI provides feedback and improvement suggestions.
 
 ---
 
-## 📈 Personalized Development Plans
+##  Personalized Development Plans
 
 Users can generate a structured roadmap:
 
@@ -112,7 +112,7 @@ Progress can be tracked via:
 
 ---
 
-# 🧩 Architecture
+#  Architecture
 
 The project follows a **modular architecture separating interface, business logic, and AI services**.
 
@@ -152,7 +152,7 @@ This structure allows the system to remain **scalable, modular, and easy to exte
 
 ---
 
-# 🛠 Tech Stack
+#  Tech Stack
 
 | Component     | Technology          |
 | ------------- | ------------------- |
@@ -164,7 +164,7 @@ This structure allows the system to remain **scalable, modular, and easy to exte
 
 ---
 
-# ⚙️ Installation
+#  Installation
 
 Clone the repository:
 
@@ -209,7 +209,7 @@ Then fill in your API keys.
 
 ---
 
-# ▶️ Running the Bot
+#  Running the Bot
 
 Start the bot:
 
@@ -221,7 +221,7 @@ Once running, the bot will connect to Discord and respond to slash commands.
 
 ---
 
-# 🔬 Future Improvements
+#  Future Improvements
 
 Planned extensions include:
 
